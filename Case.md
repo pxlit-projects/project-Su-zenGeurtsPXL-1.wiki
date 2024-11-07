@@ -1,56 +1,52 @@
 # The case 
 > Content management & publishing system news articles/blog posts
-In this project, students build a full-stack application for managing and publishing internal news articles within an organization. This system enables editors to write, approve, and publish articles, keeping employees up-to-date with the latest news. The application consists of three microservices: PostService, ReviewService, and CommentService.
+In this project, students build a full-stack application for managing and publishing internal news articles within an organization. This system enables editors to write, approve, and publish articles, keeping employees up-to-date with the latest news.
 
-### Bounded context
-1. Post Service: Laat redacteurs toe om posts aan te maken en aan te passen.
-2. Review Service: Laat redacteurs toe om posts goed te keuren of af te wijzen
-3. Comment Service: Laat gebruikers toe om reacties te plaatsen op posts
-4. 
+### Services
+1. Post Service: Allow editors to create and edit posts
+2. Review Service: Allow editors to approve or reject posts
+3. Comment Service: Allow users to comment on posts
 
 # User stories
 ### Post Service
-- US1: Als redacteur wil ik nieuwe posts kunnen aanmaken, zodat ik nieuws en updates kan delen met de organisatie.
+- US1: As an editor, I want to be able to create new posts so I can share news and updates with the organization
 
-- US2: Als redacteur wil ik posts kunnen opslaan als concept, zodat ik er later aan kan verderwerken of kan wachten op goedkeuring
+- US2: As an editor, I want to be able to save posts as drafts so I can continue working on them later or wait for approval
 
-- US3: Als redacteur wil ik de inhoud van een post kunnen bewerken, zodat ik fouten kan corrigeren en inhoud kan bijwerken.
+- US3: As an editor, I want to be able to edit the content of a post so I can correct errors and update content
 
-- US4: Als gebruiker wil ik een overzicht van gepubliceerde posts kunnen zien, zodat ik op de hoogte blijf van het laatste nieuws.
+- US4: As a user, I want to be able to see an overview of published posts so that I can stay up to date with the latest news
 
-- US5: Als gebruiker wil ik posts kunnen filteren op basis van inhoud, auteur & categorie
+- US5: As a user I want to be able to filter posts based on content, author & category
 
 ### Review Service
-- US7: Als hoofdredacteur wil ik ingediende posts kunnen bekijken en goedkeuren of afwijzen, zodat alleen goedgekeurde content wordt gepubliceerd. 
+- US7: As editor-in-chief, I want to be able to review and approve or reject submitted posts so that only approved content is published
 
-- US8: Als redacteur wil ik een melding ontvangen wanneer een post goedgekeurd of afgewezen is, zodat ik weet of het gepubliceerd kan worden of moet worden herzien.
+- US8: As an editor, I want to be notified when a post is approved or rejected so I know whether it can be published or needs to be revised
 
-- US9: Als redacteur wil ik opmerkingen kunnen toevoegen bij afwijzing van een post, zodat de redacteur weet welke wijzigingen er nodig zijn.
+- US9: As an editor, I want to be able to add comments when a post is rejected so the editor knows what changes are needed
 
 ### Comment Service
-- US10: Als gebruiker wil ik een reactie kunnen plaatsen op een post, zodat ik mijn mening kan delen of vragen kan stellen
+- US10: As a user I want to be able to comment on a post so I can share my opinion or ask questions
  
-- US11:  Als gebruiker wil ik reacties van andere collega’s kunnen lezen, zodat ik een indruk krijg van hun mening of vragen over het artikel
+- US11: As a user I want to be able to read comments from other colleagues so that I can get an impression of their opinion or questions about the article
 
-- US12: Als gebruiker wil ik mijn eigen reacties kunnen bewerken of verwijderen, zodat ik altijd mijn eigen bijdragen kan corrigeren of verwijderen
+- US12: As a user I want to be able to edit or delete my own comments so that I can always correct or delete my own contributions
 
 # Authentication
-Uitwerken van authenticatiesysteem is niet nodig
+Developing an authentication system is not necessary
 
 ### Frontend
-AuthService die de rol / user bijhoudt.
-Wijzigen rol / user via login scherm, geen communicatie met backend nodig
+AuthService that keeps track of the role or user
+Change role or user via login screen, no communication with backend needed
 
 ### Backend
-Leest rol / user uit de header en gebruikt deze in de logica
+Reads role or user from header and uses it in logic
 
 # Extra
-Er moet communicatie zijn tussen je microservices
-1. met Open-Feign
-2. via de message bus
-Microservices moeten onafhankelijk van elkaar blijven werken
-Test coverage moet 70% (backend) & 50% (frontend) zijn
-Pas LogBack toe in elke microservice, log zeker naar file.
-Kortom, alles gezien in de labos, dient toegepast te worden in je case.
+- There needs to be communication between your microservices with Open-Feign or via de message bus
+- Microservices should continue to work independently
+- Test coverage should be 70% (backend) & 50% (frontend)
+- Apply LogBack in every microservice, definitely log to file
 
 
