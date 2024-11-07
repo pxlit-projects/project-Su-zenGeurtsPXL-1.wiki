@@ -1,8 +1,6 @@
-# The case 
-> Content management & publishing system news articles/blog posts
+# Content management & publishing system news articles/blog posts
 In this project, students build a full-stack application for managing and publishing internal news articles within an organization. This system enables editors to write, approve, and publish articles, keeping employees up-to-date with the latest news.
 
-### Services
 1. Post Service: Allow editors to create and edit posts
 2. Review Service: Allow editors to approve or reject posts
 3. Comment Service: Allow users to comment on posts
