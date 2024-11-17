@@ -18,7 +18,7 @@ In this project, students build a full-stack application for managing and publis
 - US5: As a user I want to be able to filter posts based on content, author & category
 
 ### Review Service
-- US7: As editor-in-chief, I want to be able to review and approve or reject submitted posts so that only approved content is published
+- US7: As editor, I want to be able to review and approve or reject submitted posts so that only approved content is published
 
 - US8: As an editor, I want to be notified when a post is approved or rejected so I know whether it can be published or needs to be revised
 
