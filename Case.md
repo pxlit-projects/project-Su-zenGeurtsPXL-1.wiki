@@ -7,7 +7,8 @@ In this project, students build a full-stack application for managing and publis
 
 # User stories
 ### Post Service
-- US1: As an editor, I want to be able to create new posts so I can share news and updates with the organization
+- [US1](https://github.com/pxlit-projects/project-Su-zenGeurtsPXL-1/issues/2): 
+As an editor, I want to be able to create new posts so I can share news and updates with the organization
 
 - US2: As an editor, I want to be able to save posts as drafts so I can continue working on them later or wait for approval
 
