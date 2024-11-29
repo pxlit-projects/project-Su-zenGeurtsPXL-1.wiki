@@ -42,10 +42,6 @@ Change role or user via login screen, no communication with backend needed
 ### Backend
 Reads role or user from header and uses it in logic
 
-# Extra
-- There needs to be communication between your microservices with Open-Feign or via de message bus
-- Microservices should continue to work independently
-- Test coverage should be 70% (backend) & 50% (frontend)
-- Apply LogBack in every microservice, definitely log to file
-
-
+### Testing
+- Backend (70%) &rarr; Intelij IDEA
+- Frontend (50%) &rarr; Jasmine & ~~Karming~~ Jest
