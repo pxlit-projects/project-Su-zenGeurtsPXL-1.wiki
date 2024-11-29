@@ -8,4 +8,4 @@ Everything about [the technical requirements](https://github.com/pxlit-projects/
 All [deadlines](https://github.com/pxlit-projects/project-Su-zenGeurtsPXL-1/wiki/Deadlines).
 
 # Process
-Everything needed in the [process](https://github.com/pxlit-projects/project-Su-zenGeurtsPXL-1/wiki/Process)of making this project.
+Everything needed in the [process](https://github.com/pxlit-projects/project-Su-zenGeurtsPXL-1/wiki/Process) of making this project.
