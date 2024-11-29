@@ -10,3 +10,8 @@
 - [ ] Navigation with Angular routing &rarr; Routeguards
 - [ ] Components from Angular material library &rarr; also tailwindCSS as UI library is permitted
 - [ ] The application is Docker ready &rarr; environment files for the build proces & working dockerfiles (+ docker-compose)
+
+# Backend: Spring Cloud project
+- [ ] There needs to be communication between your microservices with Open-Feign or via de message bus
+- [ ] Microservices should continue to work independently
+- [ ] Apply LogBack in every microservice, definitely log to file
