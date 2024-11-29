@@ -1,12 +1,8 @@
 # Entities
 ![UML Diagram of enitities](https://github.com/pxlit-projects/project-Su-zenGeurtsPXL-1/blob/main/architecture/entities.drawio.svg)
 
-### Frontend: Dummy users
-- id
-- name
-- password
-- email???
-- role (editor OR user OR guest???)
+### User roles
+- editor OR user OR guest???
 
 # End points
 ### Post Service
