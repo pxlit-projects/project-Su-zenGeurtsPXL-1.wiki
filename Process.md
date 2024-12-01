@@ -16,8 +16,10 @@
 - @GetMapping("/notifications/{userId}") `getPostNotificationsByUserId(Long userId)`
 - @GetMapping("/{id}/with-reviews") `getPostByIdWithReviews(Long id)` &rarr; REVIEW SERVICE `getReviewById(Long id)`
 - @GetMapping("/{id}/with-comments") `getPostByIdWithComments(Long id)` &rarr; COMMENT SERVICE `getCommentById(Long id)`
+- @GetMapping("/{id}") `getPostNotificationByPostId(Long postId)`
 - @PostMapping("/") `postPost(PostRequest postRequest)`
-- @PutMapping("/{id}") `putPost(PostRequest postRequest)`
+- @PutMapping("/{id}") `putPost(Long id, PostRequest postRequest)`
+- @PutMapping("/notification/{notificationId}") `putNotification(Long notificationId, NotificationRequest notificationRequest)`
 - @DeleteMapping("/{id}") `deletePostById(Long id)`
 
 ### Review Service
