@@ -10,31 +10,31 @@
 
 # End points
 ### Post Service
-- [ ] @GetMapping("/") `getAllPosts()`
-- [ ] @GetMapping("/{id}") `getPostById(Long id)`
-- [ ] @GetMapping("/categories") `getAllPostCategories()`
+- [x] @GetMapping("/") `getAllPosts()`
+- [x] @GetMapping("/{id}") `getPostById(@PathVariable Long id)`
+- [x] @GetMapping("/categories") `getAllPostCategories()`
 - [ ] @GetMapping("/published") `getPublishedPosts()`
 - [ ] @GetMapping("/submitted") `getSubmittedPosts()`
-- [ ] @GetMapping("/{id}/with-reviews") `getPostByIdWithReviews(Long id)` &rarr; `Review Service` [SYNC]
-- [ ] @GetMapping("/{id}/with-comments") `getPostByIdWithComments(Long id)` &rarr; `Comment Service` [SYNC]
-- [ ] @GetMapping("/notifications/{userId}") `getPostsByuserIdWithNotifications(Long userId)` &rarr; `Notification Service` [SYNC]
-- [ ] @PostMapping("/") `addPost(PostRequest postRequest)`
-- [ ] @PostMapping("/{id}/submit") `submitPost(Long id)`
-- [ ] @PostMapping("/{id}/publish") `publishPost(Long id)` &rarr; `Review Service` [SYNC]
-- [ ] @PutMapping("/{id}") `editPost(Long id, PostRequest postRequest)`
+- [ ] @GetMapping("/{id}/with-reviews") `getPostByIdWithReviews(@PathVariable Long id)` &rarr; `Review Service` [SYNC]
+- [ ] @GetMapping("/{id}/with-comments") `getPostByIdWithComments(@PathVariable Long id)` &rarr; `Comment Service` [SYNC]
+- [ ] @GetMapping("/notifications/{userId}") `getPostsByuserIdWithNotifications(@PathVariable Long userId)` &rarr; `Notification Service` [SYNC]
+- [x] @PostMapping("/") `addPost(@RequestBody PostRequest postRequest)`
+- [ ] @PostMapping("/{id}/submit") `submitPost(@PathVariable Long id)`
+- [ ] @PostMapping("/{id}/publish") `publishPost(@PathVariable Long id)` &rarr; `Review Service` [SYNC]
+- [ ] @PutMapping("/{id}") `editPost(@PathVariable Long id, @RequestBody PostRequest postRequest)`
 
 ### Review Service
-- [ ] @GetMapping("/{id}") `getReviewById(Long id)`
-- [ ] @PostMapping("/") `addReview(ReviewRequest reviewRequest)` &rarr; `Post Service` [SYNC] &rarr; `Notification Service` [ASYNC]
+- [ ] @GetMapping("/{id}") `getReviewById(@PathVariable Long id)`
+- [ ] @PostMapping("/") `addReview(@RequestBody ReviewRequest reviewRequest)` &rarr; `Post Service` [SYNC] &rarr; `Notification Service` [ASYNC]
 
 
 ### Comment Service
-- [ ] @GetMapping("/{id}") `getCommentById(Long id)`
-- [ ] @PostMapping("/") `addComment(CommnetRequest commentRequest)` &rarr; `Post Service` [SYNC] &rarr; `Notification Service` [ASYNC]
-- [ ] @PutMapping("/{id}") `editComment(CommnetRequest commentRequest)`
-- [ ] @DeleteMapping("/{id}") `deleteCommentById(Long id)`
+- [ ] @GetMapping("/{id}") `getCommentById(@PathVariable Long id)`
+- [ ] @PostMapping("/") `addComment(@RequestBody CommentRequest commentRequest)` &rarr; `Post Service` [SYNC] &rarr; `Notification Service` [ASYNC]
+- [ ] @PutMapping("/{id}") `editComment(@RequestBody CommentRequest commentRequest)`
+- [ ] @DeleteMapping("/{id}") `deleteCommentById(@PathVariable Long id)`
 
 ### Notification Service
-- [ ] @GetMapping("/{id}") `getNotificationById(Long id)`
-- [ ] @PostMapping("/") `addNotification(NotificationRequest notificationRequest)`
-- [ ] @PutMapping("/{id}/read") `readNotification(Long id, NotificationRequest notificationRequest)`
+- [ ] @GetMapping("/{id}") `getNotificationById(@PathVariable Long id)`
+- [ ] @PostMapping("/") `addNotification(@RequestBody NotificationRequest notificationRequest)`
+- [ ] @PutMapping("/{id}/read") `readNotification(@PathVariable Long id, @RequestBody NotificationRequest notificationRequest)`
