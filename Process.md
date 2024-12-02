@@ -13,20 +13,23 @@
 - @GetMapping("/categories") `getAllPostCategories()`
 - @GetMapping("/published") `getPublishedPosts()`
 - @GetMapping("/submitted") `getSubmittedPosts()`
-- @GetMapping("/notifications/{userId}") `getPostNotificationsByUserId(Long userId)`
+- @GetMapping("/notifications/{userId}") `getPostsByuserIdWithNotifications(Long userId)` &rarr; NOTIFICATION SERVICE `getNotificationsByPostId(Long postId)`
 - @GetMapping("/{id}/with-reviews") `getPostByIdWithReviews(Long id)` &rarr; REVIEW SERVICE `getReviewById(Long id)`
 - @GetMapping("/{id}/with-comments") `getPostByIdWithComments(Long id)` &rarr; COMMENT SERVICE `getCommentById(Long id)`
-- @GetMapping("/{id}") `getPostNotificationByPostId(Long postId)`
 - @PostMapping("/") `postPost(PostRequest postRequest)`
 - @PutMapping("/{id}") `putPost(Long id, PostRequest postRequest)`
-- @PutMapping("/notification/{notificationId}") `putNotification(Long notificationId, NotificationRequest notificationRequest)`
 - @DeleteMapping("/{id}") `deletePostById(Long id)`
 
 ### Review Service
-- @PostMapping("/approve/{postId}") `approve(Long postId)` &rarr; POST SERVICE `putPost()` AND notify editor with rabbitmq
-- @PostMapping("/reject/{postId}") `reject(Long postId)` &rarr; POST SERVICE `putPost()` AND notify editor with rabbitmq
-- @PostMapping("/") `postReview(ReviewRequest reviewRequest)` &rarr; POST SERVICE `putPost()` AND notify editor with rabbitmq
+- @PostMapping("/approve/{postId}") `approve(Long postId)` &rarr; POST SERVICE `putPost()` AND send notification to event bus
+- @PostMapping("/reject/{postId}") `reject(Long postId)` &rarr; POST SERVICE `putPost()` AND send notification to event bus
+- @PostMapping("/") `postReview(ReviewRequest reviewRequest)` &rarr; POST SERVICE `putPost()` AND send notification to event bus
 - @GetMapping("/{id}") `getReviewById(Long id)`
+
+### Notification Service
+- @GetMapping("/notification/{postId}") `getNotificationsById(Long id)`
+- @PostMapping("/") `postNotification(NotificationRequest notificationRequest)` &rarr; POST SERVICE `putPost()`
+- @PutMapping("/notification/{notificationId}") `putNotification(Long notificationId, NotificationRequest notificationRequest)`
 
 ### Comment Service
 - @GetMapping("/{id}") `getCommentById(Long id)`
