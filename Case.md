@@ -36,8 +36,7 @@ As an editor, I want to be able to create new posts so I can share news and upda
 Developing an authentication system is not necessary
 
 ### Frontend
-AuthService that keeps track of the role or user
-Change role or user via login screen, no communication with backend needed
+AuthService that keeps track of the role or user. Change role or user via login screen, no communication with backend needed
 
 ### Backend
 Reads role or user from header and uses it in logic
