@@ -20,8 +20,8 @@
 - [ ] @GetMapping("/user/{userId}") `getPostsByuserId(@PathVariable Long userId)`
 - [ ] @GetMapping("/user/{userId}/with-notifications") `getPostsByuserIdWithNotifications(@PathVariable Long userId)` &rarr; `Notification Service` [SYNC]
 - [x] @PostMapping("/") `addPost(@RequestBody PostRequest postRequest)`
-- [ ] @PostMapping("/{id}/submit") `submitPost(@PathVariable Long id)`
-- [ ] @PostMapping("/{id}/publish") `publishPost(@PathVariable Long id)` &rarr; `Review Service` [SYNC]
+- [ ] @PostMapping("/submit/{id}") `submitPost(@PathVariable Long id)`
+- [ ] @PostMapping("/publish/{id}") `publishPost(@PathVariable Long id)` &rarr; `Review Service` [SYNC]
 - [ ] @PutMapping("/{id}") `editPost(@PathVariable Long id, @RequestBody PostRequest postRequest)`
 
 ### Review Service
