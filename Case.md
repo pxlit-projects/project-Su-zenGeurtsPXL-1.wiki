@@ -12,7 +12,7 @@ As an editor, I want to be able to create new posts so I can share news and upda
 
 - [US2](https://github.com/pxlit-projects/project-Su-zenGeurtsPXL-1/issues/4): As an editor, I want to be able to save posts as drafts so I can continue working on them later or wait for approval
 
-- US3: As an editor, I want to be able to edit the content of a post so I can correct errors and update content
+- [US3](https://github.com/pxlit-projects/project-Su-zenGeurtsPXL-1/issues/5): As an editor, I want to be able to edit the content of a post so I can correct errors and update content
 
 - US4: As a user, I want to be able to see an overview of published posts so that I can stay up to date with the latest news
 
