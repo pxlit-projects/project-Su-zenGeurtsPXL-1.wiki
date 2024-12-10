@@ -10,7 +10,7 @@ In this project, students build a full-stack application for managing and publis
 - [US1](https://github.com/pxlit-projects/project-Su-zenGeurtsPXL-1/issues/2): 
 As an editor, I want to be able to create new posts so I can share news and updates with the organization
 
-- US2: As an editor, I want to be able to save posts as drafts so I can continue working on them later or wait for approval
+- [US2](https://github.com/pxlit-projects/project-Su-zenGeurtsPXL-1/issues/4): As an editor, I want to be able to save posts as drafts so I can continue working on them later or wait for approval
 
 - US3: As an editor, I want to be able to edit the content of a post so I can correct errors and update content
 
