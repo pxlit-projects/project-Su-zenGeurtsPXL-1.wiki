@@ -5,15 +5,14 @@
 
 ### User roles
 - Editor 
-- User 
-- Guest???
+- User
 
 # End points
 ### Post Service
 - [x] @GetMapping("/") `getAllPosts()`
 - [x] @GetMapping("/{id}") `getPostById(@PathVariable Long id)`
 - [x] @GetMapping("/categories") `getAllPostCategories()`
-- [ ] @GetMapping("/published") `getPublishedPosts()`
+- [x] @GetMapping("/published") `getPublishedPosts()`
 - [ ] @GetMapping("/submitted") `getSubmittedPosts()`
 - [ ] @GetMapping("/{id}/with-reviews") `getPostByIdWithReviews(@PathVariable Long id)` &rarr; `Review Service` [SYNC]
 - [ ] @GetMapping("/{id}/with-comments") `getPostByIdWithComments(@PathVariable Long id)` &rarr; `Comment Service` [SYNC]
@@ -22,7 +21,7 @@
 - [x] @PostMapping("/") `addPost(@RequestBody PostRequest postRequest)`
 - [x] @PostMapping("/submit/{id}") `submitPost(@PathVariable Long id)`
 - [ ] @PostMapping("/publish/{id}") `publishPost(@PathVariable Long id)` &rarr; `Review Service` [SYNC]
-- [ ] @PutMapping("/{id}") `editPost(@PathVariable Long id, @RequestBody PostRequest postRequest)`
+- [x] @PutMapping("/{id}") `editPost(@PathVariable Long id, @RequestBody PostRequest postRequest)`
 
 ### Review Service
 - [ ] @GetMapping("/{id}") `getReviewById(@PathVariable Long id)`
