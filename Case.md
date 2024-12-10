@@ -14,9 +14,9 @@ As an editor, I want to be able to create new posts so I can share news and upda
 
 - [US3](https://github.com/pxlit-projects/project-Su-zenGeurtsPXL-1/issues/5): As an editor, I want to be able to edit the content of a post so I can correct errors and update content
 
-- US4: As a user, I want to be able to see an overview of published posts so that I can stay up to date with the latest news
+- [US4](https://github.com/pxlit-projects/project-Su-zenGeurtsPXL-1/issues/6): As a user, I want to be able to see an overview of published posts so that I can stay up to date with the latest news
 
-- US5: As a user I want to be able to filter posts based on content, author & category
+- [US5](https://github.com/pxlit-projects/project-Su-zenGeurtsPXL-1/issues/7): As a user I want to be able to filter posts based on content, author & category
 
 ### Review Service
 - US7: As editor, I want to be able to review and approve or reject submitted posts so that only approved content is published
