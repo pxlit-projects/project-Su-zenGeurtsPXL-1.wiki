@@ -25,8 +25,9 @@
 
 ### Review Service
 - [ ] @GetMapping("/{id}") `getReviewById(@PathVariable Long id)`
-- [ ] @PostMapping("/") `addReview(@RequestBody ReviewRequest reviewRequest)` &rarr; `Post Service` [SYNC] &rarr; `Notification Service` [ASYNC]
-
+- [ ] @PostMapping("/approve/{postId}") `approvePost(@PathVariable Long postId)` &rarr; `Post Service` [SYNC] &rarr; `Notification Service` [ASYNC]
+- [ ] @PostMapping("/reject/{postId}") `rejectPost(@PathVariable Long postId)` &rarr; `Post Service` [SYNC] &rarr; `Notification Service` [ASYNC]
+- [ ] @PostMapping("/addReview/{postId}") `addReview(@PathVariable Long postId, @RequestBody ReviewRequest reviewRequest)` &rarr; `Post Service` [SYNC] &rarr; `Notification Service` [ASYNC]
 
 ### Comment Service
 - [ ] @GetMapping("/{id}") `getCommentById(@PathVariable Long id)`
