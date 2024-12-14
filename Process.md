@@ -19,14 +19,14 @@
 - [x] @GetMapping("/user/{userId}") `getPostsByuserId(@PathVariable Long userId)`
 - [ ] @GetMapping("/user/{userId}/with-notifications") `getNotificationsByuserId(@PathVariable Long userId)`
 - [x] @PostMapping("/") `addPost(@RequestBody PostRequest postRequest)`
-- [x] @PostMapping("/submit/{id}") `submitPost(@PathVariable Long id)`
+- [x] @PostMapping("/submit/{id}") `submitPost(@PathVariable Long id, @RequestBody PostRequest postRequest)`
 - [ ] @PostMapping("/publish/{id}") `publishPost(@PathVariable Long id)` &rarr; `Review Service` [SYNC]
 - [x] @PutMapping("/{id}") `editPost(@PathVariable Long id, @RequestBody PostRequest postRequest)`
 
 ### Review Service
 - [ ] @GetMapping("/{id}") `getReviewById(@PathVariable Long id)`
-- [ ] @PostMapping("/approve/{postId}") `approvePost(@PathVariable Long postId)` &rarr; `Post Service` [SYNC] &rarr; `Post Service` [ASYNC]
-- [ ] @PostMapping("/reject/{postId}") `rejectPost(@PathVariable Long postId)` &rarr; `Post Service` [SYNC] &rarr; `Post Service` [ASYNC]
+- [ ] @PostMapping("/approve/{postId}") `approvePost(@PathVariable Long postId, @RequestBody PostRequest postRequest)` &rarr; `Post Service` [SYNC] &rarr; `Post Service` [ASYNC]
+- [ ] @PostMapping("/reject/{postId}") `rejectPost(@PathVariable Long postId, @RequestBody PostRequest postRequest)` &rarr; `Post Service` [SYNC] &rarr; `Post Service` [ASYNC]
 - [ ] @PostMapping("/addReview/{postId}") `addReview(@PathVariable Long postId, @RequestBody ReviewRequest reviewRequest)` &rarr; `Post Service` [SYNC] &rarr; `Notification Service` [ASYNC]
 
 ### Comment Service
