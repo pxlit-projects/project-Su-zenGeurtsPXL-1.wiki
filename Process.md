@@ -13,18 +13,18 @@
 - [x] @GetMapping("/{id}") `getPostById(@PathVariable Long id)`
 - [x] @GetMapping("/categories") `getAllPostCategories()`
 - [x] @GetMapping("/published") `getPublishedPosts()`
-- [ ] @GetMapping("/submitted") `getSubmittedPosts()`
-- [ ] @GetMapping("/{id}/with-reviews") `getPostByIdWithReviews(@PathVariable Long id)` &rarr; `Review Service` [SYNC]
+- [x] @GetMapping("/submitted") `getSubmittedPosts()`
+- [x] @GetMapping("/{id}/with-reviews") `getPostByIdWithReviews(@PathVariable Long id)` &rarr; `Review Service` [SYNC]
 - [ ] @GetMapping("/{id}/with-comments") `getPostByIdWithComments(@PathVariable Long id)` &rarr; `Comment Service` [SYNC]
 - [x] @GetMapping("/user/{userId}") `getPostsByuserId(@PathVariable Long userId)`
 - [ ] @GetMapping("/notification/user/{userId}") `getNotificationsByuserId(@PathVariable Long userId)`
 - [x] @PostMapping("/") `addPost(@RequestBody PostRequest postRequest)`
 - [x] @PostMapping("/submit/{id}") `submitPost(@PathVariable Long id, @RequestBody PostRequest postRequest)`
-- [ ] @PostMapping("/publish/{id}") `publishPost(@PathVariable Long id)` &rarr; `Review Service` [SYNC]
+- [x] @PostMapping("/publish/{id}") `publishPost(@PathVariable Long id)` &rarr; `Review Service` [SYNC]
 - [x] @PutMapping("/{id}") `editPost(@PathVariable Long id, @RequestBody PostRequest postRequest)`
 
 ### Review Service
-- [ ] @GetMapping("/{id}") `getReviewById(@PathVariable Long id)`
+- [ ] @GetMapping("/post/{id}") `getReviewsByPostId(@PathVariable Long postId)`
 - [ ] @PostMapping("/approve") `approve(@RequestBody ReviewRequest reviewRequest)` &rarr; `Post Service` [SYNC] &rarr; `Post Service` [ASYNC]
 - [ ] @PostMapping("/reject") `reject(@RequestBody ReviewRequest reviewRequest)` &rarr; `Post Service` [SYNC] &rarr; `Post Service` [ASYNC]
 - [ ] @PostMapping("/addReview") `addReview(@RequestBody ReviewRequest reviewRequest)` &rarr; `Post Service` [SYNC] &rarr; `Notification Service` [ASYNC]
