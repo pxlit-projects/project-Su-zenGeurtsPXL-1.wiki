@@ -17,7 +17,7 @@
 - [ ] @GetMapping("/{id}/with-reviews") `getPostByIdWithReviews(@PathVariable Long id)` &rarr; `Review Service` [SYNC]
 - [ ] @GetMapping("/{id}/with-comments") `getPostByIdWithComments(@PathVariable Long id)` &rarr; `Comment Service` [SYNC]
 - [x] @GetMapping("/user/{userId}") `getPostsByuserId(@PathVariable Long userId)`
-- [ ] @GetMapping("/user/{userId}/with-notifications") `getNotificationsByuserId(@PathVariable Long userId)`
+- [ ] @GetMapping("/notification/user/{userId}") `getNotificationsByuserId(@PathVariable Long userId)`
 - [x] @PostMapping("/") `addPost(@RequestBody PostRequest postRequest)`
 - [x] @PostMapping("/submit/{id}") `submitPost(@PathVariable Long id, @RequestBody PostRequest postRequest)`
 - [ ] @PostMapping("/publish/{id}") `publishPost(@PathVariable Long id)` &rarr; `Review Service` [SYNC]
